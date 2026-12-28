@@ -17,7 +17,7 @@ public class Main {
                 meters++;
 
                 double sum = 0;
-                for (int i = 0; i < 1_000_000; i++) {
+                for (int i = 0; i < 1000000; i++) {
                     sum += Math.sqrt(i);
                 }
 
